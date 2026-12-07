@@ -44,7 +44,7 @@ intellijPlatform {
         changeNotes.set(
             """
             <ul>
-              <li>Removed the white ignored-conflict background from the three-way merge viewer.</li>
+              <li>Updated the build to Gradle 9.9.3 and IntelliJ Platform Gradle Plugin 2.20.1.</li>
             </ul>
             """.trimIndent(),
         )

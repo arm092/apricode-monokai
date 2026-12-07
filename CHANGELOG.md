@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [3.0.7] - 2026-12-08
+
+### Changed
+
+- Updated the build to Gradle 9.9.3 and IntelliJ Platform Gradle Plugin 2.20.1.
+
 ## [3.0.6] - 2026-10-07
 
 ### Fixed
@@ -141,7 +147,8 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/arm092/apricode-monokai/compare/v3.0.2...HEAD
+[Unreleased]: https://github.com/arm092/apricode-monokai/compare/v3.0.7...HEAD
+[3.0.7]: https://github.com/arm092/apricode-monokai/compare/v3.0.6...v3.0.7
 [3.0.2]: https://github.com/arm092/apricode-monokai/compare/v3.0.1...v3.0.2
 [3.0.1]: https://github.com/arm092/apricode-monokai/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/arm092/apricode-monokai/compare/v2.0.0...v3.0.0
